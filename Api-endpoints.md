@@ -2,6 +2,8 @@
 
 > those endpoint doesn't need a JWT
 
+__Path : `/auth`__
+
 |method|address |        body       |    query   |     description     |
 |------|--------|-------------------|------------|---------------------|
 |`POST`|   `/`  |       TODO        |    null    |   Create an user    |
