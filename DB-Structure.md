@@ -20,7 +20,7 @@
 * date_lastseen
 * deleted
 * tags
-  * json avec function call from mysql
+  * json avec liste de tags pré définis true ou false avec function call from mysql
 
 
 ## Messages
