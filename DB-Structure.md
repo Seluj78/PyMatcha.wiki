@@ -19,3 +19,9 @@
 * deleted
 
 ## Messages
+* from
+* to
+* content
+* like
+* seen
+* timestamp
