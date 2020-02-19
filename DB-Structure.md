@@ -1,4 +1,4 @@
-User
+## User
 * id
   * Identifiant auto incrémenté de l'utilisateur
 * first_name
@@ -17,3 +17,5 @@ User
 * date_joined
 * date_lastseen
 * deleted
+
+## Messages
