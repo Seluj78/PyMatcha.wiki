@@ -10,6 +10,8 @@
 * bio
 * gender
   * male, female or other
+* sexual orientation
+  * heterosexual, homosexual, bisexual
 * birthdate
 * geohash
 * heat_score
@@ -17,6 +19,9 @@
 * date_joined
 * date_lastseen
 * deleted
+* tags
+  * json avec function call from mysql
+
 
 ## Messages
 * id
@@ -35,3 +40,16 @@
 * b_like_a: bool
 * is_match: bool
 * match_timestamp
+
+## Blocked users
+* id
+* from
+* to
+* reason
+* timestamp
+* fake user ? : bool
+
+## Profile pictures
+* id
+* user
+* image number (numero d'image/placement d'ordre des images)
