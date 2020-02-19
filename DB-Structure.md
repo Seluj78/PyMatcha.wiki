@@ -1,4 +1,4 @@
-## User
+## Users
 * id
   * Identifiant auto incrémenté de l'utilisateur
 * first_name
@@ -25,4 +25,16 @@
 * content
 * like
 * seen
+* timestamp
+
+## Matches
+* id
+* user_a
+* user_b
+* timestamp
+
+## Likes
+* id
+* to
+* from
 * timestamp
