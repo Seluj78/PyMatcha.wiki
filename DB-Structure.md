@@ -27,14 +27,11 @@
 * seen
 * timestamp
 
-## Matches
+## Interactions
 * id
-* user_a
-* user_b
-* timestamp
-
-## Likes
-* id
-* to
-* from
-* timestamp
+* user_a: id
+* user_b: id
+* a_like_b: bool
+* b_like_a: bool
+* is_match: bool
+* match_timestamp
