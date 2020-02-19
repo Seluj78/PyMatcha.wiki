@@ -19,6 +19,7 @@
 * deleted
 
 ## Messages
+* id
 * from
 * to
 * content
