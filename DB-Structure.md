@@ -53,3 +53,4 @@
 * id
 * user
 * image number (numero d'image/placement d'ordre des images)
+* is principal image
